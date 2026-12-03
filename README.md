@@ -7,6 +7,7 @@
       <h1><code>> HE'YA I'M DARIO HUERTA</code></h1>
       <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&weight=600&size=20&pause=1000&color=00F0FF&center=true&vCenter=true&width=480&lines=AI%2C+3D+Vision+%26+Software+Engineer;Defensive+%26+Offensive+Cybersecurity;Researcher+%40+L.I.A.+UPCH+%7C+LEAD+UPCH;Arch+Linux+%26+DevSecOps+Builder" alt="Typing SVG" />
       <br /><br />
+      <a href="https://dariohuerta84.github.io/something-about/"><img src="https://img.shields.io/badge/Portfolio-Something_About-1D4ED8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio — Something About" /></a>
       <a href="https://www.linkedin.com/in/matias-dario-huerta-cruz-76b059355/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
       <a href="https://www.instagram.com/dario.h.c/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
       <a href="mailto:matihuerta.c@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
@@ -39,6 +40,7 @@ WM / Shell: Hyprland (Wayland) · zsh (Caelestia-Shell)
 Role: AI, Software & Cybersecurity Engineer @ L.I.A. UPCH
 Leadership: Professional Development Lead @ LEAD UPCH
 Focus: 3D Vision & VLMs | Multi-Agent AI | Full-Stack | DevSecOps
+Portfolio: https://dariohuerta84.github.io/something-about/
 ```
 
 <p align="center">
@@ -55,6 +57,7 @@ Focus: 3D Vision & VLMs | Multi-Agent AI | Full-Stack | DevSecOps
 | [**`C8286-Vision-Clasica-vs-CNN`**](https://github.com/dariohuerta84/C8286-Proyecto1-Vision-Clasica-vs-CNN) | `Parallel Computing · HPC` | Parallelized classical vision (`POSIX SharedMemory / loky`) vs **MobileNetV2 (CUDA RTX 3050 NVML / TFLite INT8)**, adaptive cascades, 95% Bootstrap CIs, 14-page report & **13/13 CI tests**. |
 | [**`QUIM-DETECT2`**](https://github.com/dariohuerta84/QUIM-DETECT2) | `ML · Embedded Hardware` | Portable VIS/NIR spectroscopy pesticide detector (`AS7343`, 350–1000 nm) powered by **304 supervised ML models** (SVM, Random Forest, ANN) with automated stepper/servo sample capture. |
 | [**`gestion_hinton`**](https://github.com/dariohuerta84/gestion_hinton) | `DevOps · Infrastructure` | Modular multi-container Docker ecosystem for ML, PyTorch & Computer Vision workloads across **HINTON 1 & 2** lab compute servers. |
+| [**`Something About`**](https://dariohuerta84.github.io/something-about/) | `Portfolio · React 19` | Interactive personal portfolio with physics lanyard badge, reactive expressions, verified Credly certs, event gallery & live SVG sims ([Repo](https://github.com/dariohuerta84/something-about)). |
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
